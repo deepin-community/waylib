@@ -1,3 +1,9 @@
+waylib (0.3.0+git+20241018-0deepin1) unstable; urgency=medium
+
+  * Bump version to 0.3.0+git+20241018-0deepin1
+
+ -- pengfeixx <913890897@qq.com>  Tue, 15 Dec 2026 15:36:20 +0800
+
 waylib (0.3.0+git+20241018-0deepin) unstable; urgency=medium
 
   * Sync upstream code
